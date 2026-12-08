@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,20 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders submitted yet',
+      createOne: 'Create a restocking order',
+      orderId: 'Order ID',
+      submittedDate: 'Submitted',
+      items: 'Items',
+      total: 'Total',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      statusSubmitted: 'Submitted',
+      failed: 'Failed to load submitted orders: {message}'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -127,6 +142,48 @@ export default {
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget, review recommended reorders and place a restocking order',
+    budget: {
+      title: 'Restocking Budget',
+      current: 'Budget',
+      max: 'Max: {amount}',
+      label: 'Restocking budget'
+    },
+    recommendations: 'Recommended Items',
+    empty: 'No items fit within this budget. Increase the budget to see recommendations.',
+    table: {
+      select: 'Select',
+      item: 'Item',
+      trend: 'Demand Trend',
+      shortfall: 'Shortfall',
+      quantity: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    days: '{count} days',
+    summary: {
+      title: 'Order Summary',
+      selectedItems: 'Selected Items',
+      selectedTotal: 'Selected Total',
+      ofBudget: 'of {budget} budget',
+      longestLeadTime: 'Longest Lead Time',
+      note: 'Unchecking an item removes it from the order. The freed budget is not reallocated to other items.'
+    },
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: {
+      title: 'Restocking order placed',
+      message: 'Order {id} was submitted. Expected delivery: {date}.',
+      viewOrders: 'View orders'
+    },
+    failed: 'Failed to load recommendations: {message}',
+    orderFailed: 'Failed to place order: {message}'
   },
 
   // Finance/Spending
@@ -309,6 +366,38 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Purchase Orders
+  purchaseOrder: {
+    create: 'Create PO',
+    view: 'View PO',
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order Details',
+    shortage: 'Shortage',
+    units: 'units',
+    supplier: 'Supplier',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost (USD)',
+    total: 'Total',
+    expectedDelivery: 'Expected Delivery',
+    notes: 'Notes',
+    notesPlaceholder: 'Optional notes for the supplier',
+    status: 'Status',
+    createdDate: 'Created',
+    poId: 'PO Number',
+    submit: 'Create Purchase Order',
+    submitting: 'Creating...',
+    loading: 'Loading purchase order...',
+    loadError: 'Failed to load purchase order',
+    createError: 'Failed to create purchase order',
+    errors: {
+      supplierRequired: 'Supplier name is required',
+      quantityInvalid: 'Quantity must be a whole number greater than 0',
+      unitCostInvalid: 'Unit cost must be greater than 0',
+      dateRequired: 'Expected delivery date is required',
+      datePast: 'Expected delivery date cannot be in the past'
+    }
   },
 
   // Common
