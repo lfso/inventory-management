@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,20 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: {
+      title: '発注済みオーダー',
+      empty: '補充発注はまだありません',
+      createOne: '補充発注を作成する',
+      orderId: '注文ID',
+      submittedDate: '発注日',
+      items: '品目',
+      total: '合計',
+      leadTime: 'リードタイム',
+      expectedDelivery: '納品予定日',
+      status: 'ステータス',
+      statusSubmitted: '発注済み',
+      failed: '発注済みオーダーの読み込みに失敗しました: {message}'
+    },
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -127,6 +142,48 @@ export default {
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を選択し、推奨される再発注品目を確認して補充発注を行います',
+    budget: {
+      title: '補充予算',
+      current: '予算',
+      max: '上限: {amount}',
+      label: '補充予算'
+    },
+    recommendations: '推奨品目',
+    empty: 'この予算に収まる品目はありません。予算を増やすと推奨が表示されます。',
+    table: {
+      select: '選択',
+      item: '品目',
+      trend: '需要トレンド',
+      shortfall: '不足数',
+      quantity: '推奨数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    days: '{count}日',
+    summary: {
+      title: '注文概要',
+      selectedItems: '選択中の品目',
+      selectedTotal: '選択合計',
+      ofBudget: '予算 {budget} のうち',
+      longestLeadTime: '最長リードタイム',
+      note: '品目のチェックを外すと注文から除外されます。空いた予算は他の品目に再配分されません。'
+    },
+    placeOrder: '発注する',
+    placing: '発注中...',
+    success: {
+      title: '補充発注を送信しました',
+      message: '注文 {id} を送信しました。納品予定日: {date}',
+      viewOrders: '注文を表示'
+    },
+    failed: '推奨の読み込みに失敗しました: {message}',
+    orderFailed: '発注に失敗しました: {message}'
   },
 
   // Finance/Spending
@@ -309,6 +366,38 @@ export default {
     english: 'English',
     japanese: '日本語',
     selectLanguage: '言語を選択'
+  },
+
+  // Purchase Orders
+  purchaseOrder: {
+    create: '発注書を作成',
+    view: '発注書を表示',
+    createTitle: '発注書の作成',
+    viewTitle: '発注書の詳細',
+    shortage: '不足数',
+    units: '個',
+    supplier: '仕入先',
+    quantity: '数量',
+    unitCost: '単価 (USD)',
+    total: '合計',
+    expectedDelivery: '納品予定日',
+    notes: '備考',
+    notesPlaceholder: '仕入先への備考（任意）',
+    status: 'ステータス',
+    createdDate: '作成日',
+    poId: '発注番号',
+    submit: '発注書を作成',
+    submitting: '作成中...',
+    loading: '発注書を読み込み中...',
+    loadError: '発注書の読み込みに失敗しました',
+    createError: '発注書の作成に失敗しました',
+    errors: {
+      supplierRequired: '仕入先名は必須です',
+      quantityInvalid: '数量は1以上の整数で入力してください',
+      unitCostInvalid: '単価は0より大きい値で入力してください',
+      dateRequired: '納品予定日は必須です',
+      datePast: '納品予定日に過去の日付は指定できません'
+    }
   },
 
   // Common
